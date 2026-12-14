@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Deprecated - 2026-12-14
+
+BlindPass is deprecated in favour of [BlindVault](https://github.com/allisson/blindvault) and the repository is archived. 0.11.0 is the final release. There is no migration path: BlindVault does not import BlindPass exports. The hosted instance is shut down.
+
 ## [0.11.0] - 2026-05-22
 
 ### Added
