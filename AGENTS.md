@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> **Deprecated and archived.** BlindPass is succeeded by BlindVault (`github.com/allisson/blindvault`). Make no changes here.
+
 pnpm + Turborepo monorepo. Node.js ≥24, pnpm ≥10.
 
 ## Commands

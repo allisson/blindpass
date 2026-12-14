@@ -7,6 +7,16 @@
 [![Docker Server](https://img.shields.io/docker/v/allisson/blindpass-server?label=blindpass-server)](https://hub.docker.com/r/allisson/blindpass-server)
 [![Docker Webapp](https://img.shields.io/docker/v/allisson/blindpass-webapp?label=blindpass-webapp)](https://hub.docker.com/r/allisson/blindpass-webapp)
 
+> [!WARNING]
+> **BlindPass is deprecated and this repository is archived.** It is succeeded by
+> [BlindVault](https://github.com/allisson/blindvault), a local-first, end-to-end encrypted vault
+> with no server that stores your data: <https://blindvault.allisson.dev>.
+>
+> There is no migration path: BlindVault does not import BlindPass exports, so items have to be
+> recreated by hand. The hosted instance at `blindpass.allisson.dev` is shut down. The Docker images
+> stay published but receive no further updates, including security fixes. The rest of this README
+> is kept as a historical record.
+
 **Self-hostable, end-to-end encrypted password manager built around privacy by design.** Your secrets never leave your device unencrypted — the server is a cryptographically dumb blob store that never sees plaintext. Sign up with a username only — no email address, no phone number, nothing that ties your account to your real-world identity.
 
 Four containers (Web app, Server, PostgreSQL, Redis). MIT licensed. Small enough to audit in an afternoon.
